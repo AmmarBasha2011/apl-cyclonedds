@@ -3,7 +3,7 @@
  "package": "cyclonedds",
  "version": "1.0.0",
  "title": "مكتبة cyclonedds للغة APL",
- "description": "مكتبة cyclonedds للغة APL. كلمات عربية للغة APL تلف حزمة cyclonedds.",
+ "description": "ناقل بيانات DDS بأسماء عربية: النشر، وانتظار الإقرارات، واستئناف النشر.",
  "entry": "cyclonedds_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
